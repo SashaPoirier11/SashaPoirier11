@@ -14,11 +14,6 @@
 
 Je recherche un stage dans le domaine des circuits électroniques.
 
-## Langues
-
-- Anglais : B2
-- Espagnol : B1
-
 ## Contact
 
 - LinkedIn : https://www.linkedin.com/in/sasha-poirier-946205456
