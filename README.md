@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**SashaPoirier11/SashaPoirier11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Sasha Poirier
 
-Here are some ideas to get you started:
+Étudiant ingénieur en première année (FISE1) à l'ENSSAT — Université de Rennes, à Lannion.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Centres d'intérêt
+
+- Circuits électroniques
+- Microcontrôleurs
+- Développement logiciel bas niveau
+
+## Recherche
+
+Je recherche un stage dans le domaine des circuits électroniques.
+
+## Langues
+
+- Anglais : B2
+- Espagnol : B1
+
+## Contact
+
+- LinkedIn : https://www.linkedin.com/in/sasha-poirier-946205456
+
